@@ -1,1 +1,1 @@
-﻿PRINT FOR WHILE ""
+PRINT "hello"
